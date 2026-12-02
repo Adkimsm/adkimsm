@@ -31,6 +31,10 @@ Feel free to contact me. ~~But I am still a student... I might not be avilable o
   </tr>
   
   <tr>
+    <td><a href=https://github.com/LuZhong-Li/vibe-knowledge-video-skill>LuZhong-Li/vibe-knowledge-video-skill</a></td>
+    <td>复刻 Vibe 知识大赏风格无旁白科普短视频的全流程 Skill，包含文案、分镜、动画、HTML 渲染、音效、后期发布全套规范与工程模板。</td>
+  </tr>
+  <tr>
     <td><a href=https://github.com/Henglie/Evihcra>Henglie/Evihcra</a></td>
     <td>不压缩包 Evihcra：生成更大的标准压缩包，不填充无效数据。C++ / Win32 + GDI+ / CLI。</td>
   </tr>
@@ -66,15 +70,11 @@ Feel free to contact me. ~~But I am still a student... I might not be avilable o
     <td><a href=https://github.com/CyrilGuoCODE/Auto366>CyrilGuoCODE/Auto366</a></td>
     <td>天学网自动化答题！解放双手！</td>
   </tr>
-  <tr>
-    <td><a href=https://github.com/chenming0v0/OMPiUI>chenming0v0/OMPiUI</a></td>
-    <td>将OMP的sdk接入做出的第三方UI工具，提供便捷的网络连接服务和方便的管理UI</td>
-  </tr>
 </table>
 
 </div>
 
-Update At 2026-12-1    8:16
+Update At 2026-12-2    7:25
 
 ---
 
