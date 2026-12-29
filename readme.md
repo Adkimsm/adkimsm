@@ -31,6 +31,10 @@ Feel free to contact me. ~~But I am still a student... I might not be avilable o
   </tr>
   
   <tr>
+    <td><a href=https://github.com/NEORUAA/OpenMiuiHome>NEORUAA/OpenMiuiHome</a></td>
+    <td>使用 Compose 完全重写的 Xiaomi HyperOS 系统桌面</td>
+  </tr>
+  <tr>
     <td><a href=https://github.com/LuZhong-Li/vibe-knowledge-video-skill>LuZhong-Li/vibe-knowledge-video-skill</a></td>
     <td>复刻 Vibe 知识大赏风格无旁白科普短视频的全流程 Skill，包含文案、分镜、动画、HTML 渲染、音效、后期发布全套规范与工程模板。</td>
   </tr>
@@ -66,15 +70,11 @@ Feel free to contact me. ~~But I am still a student... I might not be avilable o
     <td><a href=https://github.com/egoist/mygo>egoist/mygo</a></td>
     <td>Develop desktop apps with native UI or web frontend in Go</td>
   </tr>
-  <tr>
-    <td><a href=https://github.com/CyrilGuoCODE/Auto366>CyrilGuoCODE/Auto366</a></td>
-    <td>天学网自动化答题！解放双手！</td>
-  </tr>
 </table>
 
 </div>
 
-Update At 2026-12-29    4:4
+Update At 2026-12-29    14:19
 
 ---
 
